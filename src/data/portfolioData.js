@@ -41,6 +41,8 @@ export const projects = [
   {
     name: "Senior Chamber International",
     url: "seniorchamberinternational.net.in",
+    screenshot: "/senior-chamber.webp",
+    screenshotAlt: "Senior Chamber International member directory",
     description:
       "Membership-based web application for a professional organization, covering secure member registration, admin management, payment workflows, and public content publishing.",
     stack: ["Laravel", "PHP", "MySQL", "HTML", "CSS", "JavaScript", "Bootstrap"],

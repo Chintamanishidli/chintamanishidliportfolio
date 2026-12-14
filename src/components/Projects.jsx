@@ -17,8 +17,8 @@ export default function Projects({ projects }) {
           <a className="project-preview" href={`https://${project.url}`} target="_blank" rel="noreferrer" aria-label={`Open ${project.name} in a new tab`}>
             <span>Visit {project.name} ↗</span>
             <img loading="lazy" decoding="async" referrerPolicy="no-referrer"
-              src={`https://image.thum.io/get/width/1200/crop/675/noanimate/https://${project.url}/`}
-              alt={`${project.name} homepage`} onError={event => event.currentTarget.remove()} />
+              src={project.screenshot || `https://image.thum.io/get/width/1200/crop/675/noanimate/https://${project.url}/`}
+              alt={project.screenshotAlt || `${project.name} homepage`} onError={event => event.currentTarget.remove()} />
           </a>
           <p className="project-desc">{project.description}</p>
 
