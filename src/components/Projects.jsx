@@ -5,6 +5,19 @@ export default function Projects({ projects }) {
   return (
     <section id="projects" className="section-pad wrap">
       <SectionHeading title="Projects" />
+      <div className="featured-work">
+        {[
+          ["Praadan", "Full stack", "I handled the project from database design through deployment, building the APIs and interface and testing how they worked together."],
+          ["Siddhrans CRM", "Front end", "I built the complete CRM interface, including sign-in screens, role-based views and reporting dashboards."],
+          ["GymPulse", "Concept", "I’m designing a gym management app with React, Laravel and MySQL. Staff could record attendance and payments while owners review renewals."]
+        ].map(([name,role,description], i) => (
+          <article key={name} className="feature">
+            <div className="mono">0{i+1} / {role}</div>
+            <h3>{name}</h3>
+            <p>{description}</p>
+          </article>
+        ))}
+      </div>
       {projects.map((project) => (
         <article className="project" key={project.name}>
           <div className="project-top">

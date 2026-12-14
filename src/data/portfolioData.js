@@ -19,7 +19,7 @@ export const experience = [
     bullets: [
       "Developed and maintained full-stack web applications using Laravel, CodeIgniter, React.js, and MySQL for live production environments.",
       "Designed complete front-end and back-end architecture for client-facing production projects, improving performance and maintainability.",
-      "Built and managed a CRM system (siddhranscrm.in) featuring user authentication, role-based access management, and reporting dashboards.",
+      "Built the full user interface for Siddhrans CRM, including authentication screens, role-based views and reporting dashboards.",
       "Led the ‘Praadan’ project end to end, from database schema design through UI implementation and deployment.",
     ],
   },

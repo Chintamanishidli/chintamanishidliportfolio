@@ -47,8 +47,8 @@ export default function SiteNav() {
           chintamani shidli
         </NavLink>
         <div className="nav-links">
-          <NavLink section="experience">experience</NavLink>
           <NavLink section="projects">projects</NavLink>
+          <NavLink section="experience">experience</NavLink>
           <NavLink section="skills">skills</NavLink>
           <NavLink section="contact">contact</NavLink>
         </div>
