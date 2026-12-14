@@ -1,3 +1,4 @@
+import { NavLink } from "./SiteNav";
 import { ArrowUpRight, MapPin } from "lucide-react";
 
 const fieldRows = [
@@ -16,9 +17,9 @@ export default function Hero() {
   return (
     <section id="top" className="hero wrap">
       <h1 className="hero-name">
-        <a className="hero-name-link" href="#top" aria-label="Back to the top of the portfolio">
+        <NavLink className="hero-name-link" section="top" aria-label="Back to the top of the portfolio">
           Chintamani Shidli
-        </a>
+        </NavLink>
       </h1>
       <div className="fields">
         {fieldRows.map((field, index) => (
@@ -32,12 +33,13 @@ export default function Hero() {
         ))}
       </div>
       <div className="cta-row">
-        <a className="btn btn-primary" href="#projects">
+        <NavLink className="btn btn-primary" section="projects">
           View work <ArrowUpRight size={15} />
-        </a>
-        <a className="btn btn-ghost" href="#contact">
+        </NavLink>
+        <NavLink className="btn btn-ghost" section="contact">
           Get in touch
-        </a>
+        </NavLink>
+        <a className="btn btn-ghost" href="/Chintamani_Shidli_Full_Stack_Developer.pdf" download>Download resume ↓</a>
       </div>
     </section>
   );

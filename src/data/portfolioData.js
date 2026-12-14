@@ -3,7 +3,7 @@ export const experience = [
     version: "v3",
     file: "2026_05_01_000000_freelance_full_stack_developer.php",
     role: "Freelance Full Stack Developer",
-    org: "Natton Technologies Private Limited",
+    org: "Independent",
     period: "May 2026 — Present",
     bullets: [
       "Deliver full-stack web development for client projects using Laravel, CodeIgniter, React.js, and MySQL, covering both front-end and back-end implementation.",
